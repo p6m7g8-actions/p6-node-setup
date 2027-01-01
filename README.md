@@ -1,6 +1,6 @@
-# p6m7g8-actions/node-setup
+# p6m7g8-actions/p6-node-setup
 
-- [p6m7g8-actions/node-setup](#p6m7g8-actionsnode-setup)
+- [p6m7g8-actions/p6-node-setup](#p6m7g8-actionsp6-node-setup)
   - [Usage](#usage)
 
 ## Usage
